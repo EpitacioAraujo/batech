@@ -1,8 +1,0 @@
-node_modules
-dist
-legacy
-.git
-.gitignore
-Dockerfile
-.dockerignore
-*.log
